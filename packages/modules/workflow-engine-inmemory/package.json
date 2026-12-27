@@ -47,7 +47,7 @@
     "@medusajs/test-utils": "2.23.2"
   },
   "dependencies": {
-    "cron-parser": "^5.10.2",
+    "cron-parser": "^5.11.0",
     "ulid": "^3.0.2"
   },
   "peerDependencies": {
